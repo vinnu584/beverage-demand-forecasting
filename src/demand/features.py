@@ -1,4 +1,4 @@
-"""Leakage-free feature engineering for one-week-ahead forecasting.
+"""Feature engineering for one-week-ahead forecasting.
 
 Rule: every feature for week t uses sales from weeks <= t-1 only.
 Promotions and calendar events for week t are allowed because they are

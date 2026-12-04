@@ -91,7 +91,7 @@ Numbers on the synthetic data differ from the results above. It exists to show t
 ```
 src/demand/
   data.py        wide exports -> long panel
-  features.py    leakage-free features
+  features.py    feature engineering (past data only)
   models.py      baselines, LightGBM Tweedie, two-stage hurdle model
   evaluate.py    WAPE, bias, rolling-origin backtest
   synthetic.py   synthetic data with the same schema
