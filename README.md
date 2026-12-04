@@ -1,8 +1,9 @@
-# Beverage Demand Forecasting
+# 🍺 Beverage Demand Forecasting: intermittent B2B demand at product × customer level
 
 ![CI](https://github.com/vinnu584/beverage-demand-forecasting/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![LightGBM](https://img.shields.io/badge/model-LightGBM-orange)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 Weekly demand forecasting for a beverage manufacturer's B2B sales, at the level of
 **product × wholesale customer × week**. It was built as an industry project with a
@@ -102,3 +103,7 @@ reports/project_results/   anonymised results from the real data
 ## Tech
 
 Python · pandas · LightGBM · scikit-learn · matplotlib · pytest · ruff · GitHub Actions
+
+## Licence
+
+Code: MIT. The company data is confidential and not included; the synthetic data in `data/synthetic/` is free to use.
