@@ -1,0 +1,16 @@
+[project]
+name = "beverage-demand-forecasting"
+version = "1.0.0"
+description = "Leakage-free weekly demand forecasting for intermittent B2B beverage sales"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

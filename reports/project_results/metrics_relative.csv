@@ -1,0 +1,6 @@
+model,WAPE,Bias,WAPE (SKU x week),WAPE (total x week)
+Naive (last week),0.765,0.038,0.407,0.229
+Moving average (4w),0.647,-0.055,0.356,0.239
+Moving average (8w),0.61,-0.08,0.344,0.244
+LightGBM (Tweedie),0.507,-0.06,0.28,0.216
+LightGBM two-stage (hurdle),0.531,-0.028,0.283,0.193
